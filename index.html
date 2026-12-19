@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day / Night Toggle</title>
+  <meta name="description" content="An animated day and night theme switch with sun, clouds, moon and stars.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="stage">
+    <button id="theme-toggle" class="toggle" role="switch" aria-checked="false" aria-label="Switch to night mode">
+      <span class="sky"></span>
+
+      <span class="stars" aria-hidden="true">
+        <i style="--x:20%;--y:60%;--s:7px;--d:0s"></i>
+        <i style="--x:13%;--y:22%;--s:20px;--d:.4s"></i>
+        <i style="--x:30%;--y:73%;--s:12px;--d:1.2s"></i>
+        <i style="--x:37%;--y:30%;--s:14px;--d:.8s"></i>
+        <i style="--x:46%;--y:48%;--s:9px;--d:1.6s"></i>
+        <i style="--x:63%;--y:25%;--s:20px;--d:.2s"></i>
+        <i style="--x:31%;--y:87%;--s:15px;--d:1s"></i>
+        <i style="--x:51%;--y:77%;--s:9px;--d:.6s"></i>
+        <i style="--x:67%;--y:50%;--s:16px;--d:1.4s"></i>
+        <i style="--x:57%;--y:85%;--s:11px;--d:.3s"></i>
+      </span>
+
+      <span class="clouds" aria-hidden="true">
+        <span class="cloud halo">
+          <i class="c1"></i><i class="c2"></i><i class="c3"></i>
+        </span>
+        <span class="cloud">
+          <i class="c1"></i><i class="c2"></i><i class="c3"></i>
+        </span>
+      </span>
+
+      <span class="knob" aria-hidden="true">
+        <span class="face sun"></span>
+        <span class="face moon">
+          <i class="crater a"></i><i class="crater b"></i><i class="crater c"></i>
+        </span>
+      </span>
+    </button>
+    <p class="hint" id="hint">Day mode</p>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
